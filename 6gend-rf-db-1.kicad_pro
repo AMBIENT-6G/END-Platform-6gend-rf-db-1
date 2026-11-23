@@ -340,6 +340,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -351,6 +352,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -362,6 +364,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -651,6 +654,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -713,7 +717,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/ACS": [
         "RF"
@@ -749,12 +753,6 @@
         "RF"
       ],
       "/RFI2": [
-        "RF"
-      ],
-      "/RFI_N": [
-        "RF"
-      ],
-      "/RFI_P": [
         "RF"
       ],
       "/RFO": [
@@ -933,7 +931,7 @@
         "uuid": "bc7000d0-f3a1-46e5-9892-57f002569dda"
       }
     ],
-    "used_designators": "C13-15,U3,#PWR25-26,#PWR28,TP11",
+    "used_designators": "#PWR25-26,#PWR28,C13-15,TP11,U3",
     "variants": []
   },
   "sheets": [
