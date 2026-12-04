@@ -6993,7 +6993,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL05C101JB5NNWC "
+		(property "Part Number" "CL05C101JB5NNWC"
 			(at 290.83 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -7197,7 +7197,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "TDK"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7208,7 +7208,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MAJCU168BB7104KTEA01"
+		(property "Part Number" "CGA3E3X7R1H474M080AE"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7230,7 +7230,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 963-MAJCU168BB7104KT"
+		(property "Supplier Part Number" "810-CGA3E3X7R1H474ME"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7401,7 +7401,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Kyocera AVX"
 			(at 269.24 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7412,7 +7412,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MAJCU168BB7104KTEA01"
+		(property "Part Number" "KAM15AR71H102KM"
 			(at 269.24 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7434,7 +7434,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 963-MAJCU168BB7104KT"
+		(property "Supplier Part Number" "581-KAM15AR71H102KM"
 			(at 269.24 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7934,7 +7934,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Kyocera AVX"
 			(at 275.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -7945,7 +7945,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MAJCU168BB7104KTEA01"
+		(property "Part Number" "KAM15AR71H473KM"
 			(at 275.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -7967,7 +7967,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 963-MAJCU168BB7104KT"
+		(property "Supplier Part Number" "581-KAM15AR71H473KM"
 			(at 275.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9702,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL05C101JB5NNWC "
+		(property "Part Number" "CL05C101JB5NNWC"
 			(at 290.83 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -11378,7 +11378,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Kyocera AVX"
 			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
@@ -11389,7 +11389,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MAJCU168BB7104KTEA01"
+		(property "Part Number" "0603YC470KAT2A"
 			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
@@ -11411,7 +11411,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 963-MAJCU168BB7104KT"
+		(property "Supplier Part Number" "581-0603YC470KAT2A"
 			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
@@ -11630,7 +11630,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Kyocera AVX"
 			(at 269.24 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -11641,7 +11641,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MAJCU168BB7104KTEA01"
+		(property "Part Number" "KAM15AR71H102KM"
 			(at 269.24 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -11663,7 +11663,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 963-MAJCU168BB7104KT"
+		(property "Supplier Part Number" "581-KAM15AR71H102KM"
 			(at 269.24 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13097,7 +13097,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Kyocera AVX"
 			(at 187.96 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13108,7 +13108,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GXT188R61C106KE13D"
+		(property "Part Number" "KAM15AR71A105MT"
 			(at 187.96 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13130,7 +13130,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "81-GXT188R61C106KE3D"
+		(property "Supplier Part Number" "581-KAM15AR71A105MT"
 			(at 187.96 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13969,7 +13969,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" ""
 			(at 261.62 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -13980,7 +13980,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW06030000Z0EI"
+		(property "Part Number" ""
 			(at 261.62 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -14002,7 +14002,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 71-CRCW06030000Z0EI "
+		(property "Supplier Part Number" ""
 			(at 261.62 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -14371,7 +14371,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" ""
 			(at 261.62 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -14382,7 +14382,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW06030000Z0EI"
+		(property "Part Number" ""
 			(at 261.62 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -14404,7 +14404,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 71-CRCW06030000Z0EI "
+		(property "Supplier Part Number" ""
 			(at 261.62 213.36 90)
 			(hide yes)
 			(show_name no)

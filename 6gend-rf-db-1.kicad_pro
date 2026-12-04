@@ -772,7 +772,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "2026a/gerbers",
+      "plot": "2026b/gerbers",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -787,7 +787,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "2026a/${ProjectName}-components.csv",
+    "bom_export_filename": "2026b/${ProjectName}-components.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -872,6 +872,24 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
           "show": false
         }
       ],
